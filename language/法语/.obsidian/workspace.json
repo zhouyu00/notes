@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "914e24d6e163d4c4",
+    "type": "split",
+    "children": [
+      {
+        "id": "e0bd53009cfcfed4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d84583a3492cb813",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pasted image 20261201171021.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261201171021"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "64d6503df5964505",
+    "type": "split",
+    "children": [
+      {
+        "id": "8d584f6545b2d208",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6fd97e9a70227300",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "cd8e48be26a34bc5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "cd7e146761d18767",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 312.16668701171875
+  },
+  "right": {
+    "id": "ddfe6398a66671be",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ecd699b7c3bca03",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "180940f98986e191",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "vidéo/un grande débate.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "2f2ae9f00439c637",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "vidéo/un grande débate.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "9a1412d873c688a8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "b844bc19ba187ea9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "b8c2d453045728b6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "vidéo/un grande débate.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "d84583a3492cb813",
+  "lastOpenFiles": [
+    "Pasted image 20261201100215.png",
+    "Pasted image 20261201100202.png",
+    "Pasted image 20261201163522.png",
+    "Pasted image 20261201141713.png",
+    "TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md.baiduyun.uploading.cfg",
+    "TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md",
+    "TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/未命名.md.baiduyun.uploading.cfg",
+    "TCFCA/expression/tâche3/共用组A 职场福利与工作方式/逻辑链.md",
+    "TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡",
+    "TCFCA/expression/tâche3/共用组A 职场福利与工作方式/未命名.md.baiduyun.uploading.cfg",
+    "TCFCA/expression/tâche3/新技术在学校的使用.md",
+    "TCFCA/expression/tâche3/共用组A 职场福利与工作方式",
+    "TCFCA/expression/tâche3/未命名.md.baiduyun.uploading.cfg",
+    "Pasted image 20261222135307.png.baiduyun.uploading.cfg",
+    "Pasted image 20261222135307.png",
+    "TCFCA/expression/tâche3",
+    "TCFCA/expression/未命名.md.baiduyun.uploading.cfg",
+    "Unité 4 recycle/2 expliquer une intiative.md",
+    "TCFCA/expression",
+    "Unité 4 recycle/1 expliquer un problème.md",
+    "DELF/B2/Compréhension écrite.md",
+    "Pasted image 20261214095152.png",
+    "Pasted image 20261214095132.png",
+    "Pasted image 20261214095124.png",
+    "DELF/B2/未命名.md",
+    "DELF/B2/Production écrite.md",
+    "DELF/B2/Compréhension oral.md",
+    "atlier/Unité3 vie/练习/production écrite.md",
+    "atlier/Unité3 vie/6 expliquer une conséquence.md",
+    "atlier/Unité3 vie/au quotidien.md",
+    "Pasted image 20261212152404.png",
+    "atlier/Unité3 vie/练习/1 choisir de ralantir.md",
+    "Pasted image 20261210173236.png",
+    "banque français/chunks/第三人称/原因与结果.md",
+    "vidéo/un grande débate.md",
+    "atlier/Unité3 vie/5 expliquer une qualité.md",
+    "Pasted image 20261208193515.png",
+    "atlier/Unité3 vie/4 organiser sa to-do-list.md",
+    "atlier/Unité3 vie/3 organiser un plan d'action.md",
+    "banque français/chunks/第三人称/时间.md",
+    "atlier/Unité3 vie/1 choisir de ralentir.md",
+    "练习.md",
+    "atlier/Unité3 vie/2 choisir de rire.md",
+    "banque français/chunks/第二人称/关心与安慰.md",
+    "banque français/sujet/运动.md",
+    "banque français/sujet/事故 accident.md"
+  ]
+}
