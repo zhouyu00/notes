@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "a4341fda34e2f19f",
+    "type": "split",
+    "children": [
+      {
+        "id": "9ebc2942efbe76bb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e9180a4beffd5f23",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "spring/spring-framework/pic/beanDefinition.JPG"
+              },
+              "icon": "lucide-image",
+              "title": "beanDefinition"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6001f3bc34191d61",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb4003b085cd5196",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a18c63603145800",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "10e4f823d85a3920",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "9868611c09f95d6e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c9ac3aae336955b9",
+    "type": "split",
+    "children": [
+      {
+        "id": "e7bfe7768f4853fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b6e8f1e5b148b4e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "spring/spring-framework/pic/beanDefinition.JPG",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "a60f4127e50d9943",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "spring/spring-framework/pic/beanDefinition.JPG",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "aeb7c357e7b59e45",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "630985d853d3773a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "30cbaf714abc76fb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "spring/spring-framework/pic/beanDefinition.JPG",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "e9180a4beffd5f23",
+  "lastOpenFiles": [
+    "vue/vuepress-starter/README.md",
+    "vue/vuepress-starter/docs/README.md",
+    "vi/vilearn.md",
+    "vi/pic/用g重复命令.JPG",
+    "vi/pic/posix方括号表达式.JPG",
+    "templates/等待通知范式.md",
+    "spring/spring-dataAccess.md",
+    "spring/springboot/springboot.md",
+    "spring/README.md",
+    "spring/spring-security/spring-security.md",
+    "spring/spring-framework/springframework-Serlvet.md",
+    "spring/spring-framework/springframework-WebReactive.md",
+    "spring/spring-framework/integration.md",
+    "spring/spring-framework/dataAccess.md",
+    "spring/spring-framework/core.md",
+    "spring/spring-framework/pic/mvcOrWebflux.JPG",
+    "spring/spring-framework/pic/ioc容器.JPG",
+    "spring/spring-framework/pic/beanDefinition.JPG",
+    "spring/spring-framework/pic/信息流2.JPG",
+    "spring/spring-framework/pic/层级关系.JPG",
+    "spring/spring-framework/pic/信息流.JPG",
+    "rfc/rfc2251.md",
+    "spring/spring-framework/pic/捕获.JPG",
+    "nodejs/ts.md",
+    "http/1.md",
+    "math/opsearch/opsearch.md",
+    "go/go.md",
+    "git/gitlearn.md",
+    "audition/pictures/juc2.jpg",
+    "algo/algoRead.md",
+    "algo/leetcode/leetcode239.md",
+    "algo/algo1/算法竞赛.md"
+  ]
+}
