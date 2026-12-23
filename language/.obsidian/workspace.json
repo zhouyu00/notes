@@ -11,14 +11,12 @@
             "id": "40a47673147f4c2e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "french/TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md",
-                "mode": "source",
-                "source": false
+                "file": "french/Production écrite (3).pdf"
               },
-              "icon": "lucide-file",
-              "title": "Le role du travail"
+              "icon": "lucide-file-text",
+              "title": "Production écrite (3)"
             }
           }
         ]
@@ -99,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "french/TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md",
+                "file": "french/Production écrite (3).pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +116,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "french/TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md",
+                "file": "french/Production écrite (3).pdf",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "french/TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md",
+                "file": "french/Production écrite (3).pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,9 +186,29 @@
       "bases:新建数据库": false
     }
   },
-  "active": "51c2e316e186ef86",
+  "active": "40a47673147f4c2e",
   "lastOpenFiles": [
-    "未命名",
+    "english/PTEcore/writing/writing email/1223~.md",
+    "english/PTEcore/writing/writing email/1223.md",
+    "english/PTEcore/writing/writing email",
+    "english/PTEcore/writing/未命名文件夹",
+    "english/PTEcore/writing",
+    "english/PTEcore/未命名文件夹",
+    "english/PTEcore",
+    "english/未命名文件夹",
+    "french/TCFCA/expression écrite/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md",
+    "french/TCFCA/expression écrite/tâche3/共用组A 职场福利与工作方式/逻辑链.md",
+    "french/TCFCA/expression écrite/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡",
+    "french/TCFCA/expression écrite/tâche3/新技术在学校的使用.md",
+    "french/TCFCA/expression écrite/tâche3/共用组A 职场福利与工作方式",
+    "french/TCFCA/expression écrite/tâche3",
+    "french/TCFCA/expression écrite",
+    "french/Pasted image 20261201163522.png",
+    "french/Pasted image 20261201141713.png",
+    "french/Pasted image 20261201100215.png",
+    "french/练习.md",
+    "french/Pasted image 20261201100202.png",
+    "french/TCFCA/expression/tâche3/共用组A 职场福利与工作方式/工作意义与生活平衡/Le role du travail.md",
     "french/Unité 4 recycle/2 expliquer une intiative.md",
     "french/Unité 4 recycle/1 expliquer un problème.md"
   ]
