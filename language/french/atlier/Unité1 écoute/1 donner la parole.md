@@ -1,6 +1,6 @@
 
 
-![image.png](atlier/Unité1%20écoute/1%20donner%20la%20parole/image.png)
+![image.png](french/atlier/Unité1%20écoute/1%20donner%20la%20parole/image.png)
 
 élire v.t 挑选，选举
 

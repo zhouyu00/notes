@@ -1,6 +1,6 @@
 
 
-![image.png](atlier/Unité1%20écoute/2%20donner%20un%20conseil/image.png)
+![image.png](french/atlier/Unité1%20écoute/2%20donner%20un%20conseil/image.png)
 
 s’exprimer 表达
 

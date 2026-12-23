@@ -1,6 +1,6 @@
 
 
-![image.png](4%20d%C3%A9crire%20son%20environnement%20de%20travail/image.png)
+![image.png](french/atlier/Unité2%20travail/4%20décrire%20son%20environnement%20de%20travail/image.png)
 
 Quai n.m 码头
 rosée n.f 露水

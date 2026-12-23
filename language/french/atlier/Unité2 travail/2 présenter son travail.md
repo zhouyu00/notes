@@ -1,6 +1,6 @@
 
 
-![image.png](2%20pr%C3%A9senter%20son%20travail/image.png)
+![image.png](french/atlier/Unité2%20travail/2%20présenter%20son%20travail/image.png)
 
 Bonjour, je m'appelle Bertrand. Je suis cofondateur et Creative Directeur chez Welcome to the jungle.
 

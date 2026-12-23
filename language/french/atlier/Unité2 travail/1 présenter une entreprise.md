@@ -1,6 +1,6 @@
 
 
-![image.png](1%20pr%C3%A9senter%20une%20entreprise/image.png)
+![image.png](french/atlier/Unité2%20travail/1%20présenter%20une%20entreprise/image.png)
 
 dédier v.t 奉献 dédier un livre à qn
 
