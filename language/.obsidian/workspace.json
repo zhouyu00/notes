@@ -11,12 +11,14 @@
             "id": "40a47673147f4c2e",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "french/Production écrite (3).pdf"
+                "file": "french/vidéo/un grande débate.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Production écrite (3)"
+              "icon": "lucide-file",
+              "title": "un grande débate"
             }
           }
         ]
@@ -81,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 378.125
   },
   "right": {
     "id": "24ea0e6c45af3182",
@@ -97,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "french/Production écrite (3).pdf",
+                "file": "french/vidéo/un grande débate.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "french/Production écrite (3).pdf",
+                "file": "french/vidéo/un grande débate.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -159,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "french/Production écrite (3).pdf",
+                "file": "french/vidéo/un grande débate.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,6 +190,7 @@
   },
   "active": "40a47673147f4c2e",
   "lastOpenFiles": [
+    "french/Production écrite (3).pdf",
     "english/PTEcore/writing/writing email/1223~.md",
     "english/PTEcore/writing/writing email/1223.md",
     "english/PTEcore/writing/writing email",
