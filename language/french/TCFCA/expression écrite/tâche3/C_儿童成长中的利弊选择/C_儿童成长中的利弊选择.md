@@ -12,15 +12,15 @@
 | ------ | ------------------------------------------------------------ |
 | Contre | excès, dépendance, risque, influence négative, manque de contrôle |
 
-## 万能结论句
-
-Un usage modéré et encadré par les parents est la clé  pour que les enfants en tirent des bénéfices sans subir de conséquences négatives.
-
 ## 主题词汇
 
 la modération 适度
 
 l'épanouissement 个人成长
+
+## 万能结论句
+
+Un usage modéré et encadré par les parents est la clé  pour que les enfants en tirent des bénéfices sans subir de conséquences négatives.
 
 # 具体题目
 
