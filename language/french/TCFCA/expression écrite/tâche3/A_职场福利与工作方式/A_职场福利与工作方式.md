@@ -188,5 +188,74 @@ La question de amitié au travail divise les opinions.
 
 **En conclusion**, l'entreprise doit touver un équilibre entre le bien-être des employés et les exigences professionnelles.
 
+## A7 简历放照片 Photo sur le CV
+
+#### 综述
+
+L'ajout d'une photo au CV fait débat dans le monde professionnel.
+
+**Certains** estiment qu'une photo facilite la mémorisation du candidat et donne une impression de professionnalisme.
+
+**D'autres** considèrent que cela favorise la discrimination basée sur l'apparence physique.
+
+#### 观点
+
+**Pour ma part**, je pense qu'il est péférable de ne pas exiger de photos sur les candidatures.
+
+**Tout d'abord**, un recrutement devrait se baser sur les compétences, l'expérience et la motivation.
+
+**En effet**, une photo peut inconsciemment influencer le recruteur et engendrer des préjudes liée à l'âge, au genre, à l'origine.
+
+**De plus**, au Canada , les entreprises et les institutions publitiques décourgent activement cette pratique pour promouvoir les égalité des chances.
+
+**En conclusion**, l'entreprise doit touver un équilibre entre le bien-être des employés et les exigences professionnelles.
+
+## A8  企业餐配送 Repas en entreprise
+
+#### 综述
+
+Le service de livraison de repas au bureau suscite des opionions divergentes. 
+
+**D'un côté**, certains apprécient la gain de temps et la variété de choix proposés.
+
+**De l'autre**, d'autres regrettent la disparition de la pause déjeuner traditionnal et s'inquêtent des conséquences sur la  santé.
+
+#### 观点
+
+**À mon avis**, ce service peut être utile s'il est bien encadré.
+
+**Tout d'abord**, il permet des employés de gagner un temps précieux, surtout dans les zones urbaines et les restaurants sont éloignés et bondés à l'heure du déjeuner.
+
+**En effet**, un repas pause efficace contribué à maintenir un bon rythme de travail l'apres-midi.
+
+**De plus**, cela offre un grand diversité de choix alimentaire qui satisfaire tout les goûts et les régimes spécifiques.
+
+**Cependant**, il est important de proposer des options équilibres et d'encourager les employés de prendre de vrais pause loin de leur écran.
+
+**En conclusion**, l'entreprise doit touver un équilibre entre le bien-être des employés et les exigences professionnelles.
 
 
+
+## A9 缩短工时 Réduction du temps de travail
+
+#### 综述
+
+La réduction de temps du travail fait l'objet d'un débat animé dans la société.
+
+**Certains** affirment que travailler moins permet d'être plus efficace et améliorer la qualité de vie.
+
+**D'autres** craignent que cela diminue la compétitivité desn entreprise et réduise les revenues des salaries.
+
+#### 观点
+
+**Pour ma part**, je suis favorable à une réduction de temps de travail hebdomadaire.
+
+**Tout d'abord**, des expériences menées dans les pays éuropeans montrent que les employés travaillant moins d'heures sont plus concentré et plus productifs.
+
+**En effet**, la fatigue excessive entraîne les erreurs coûteuses et augmente l'absentéisme significative.
+
+**De plus**, un équilibre entre la vie professionnelle et vie privée améliore la santé mentale et physique des travailleurs.
+
+**Cependant**, cette masure doit être adaptée à chaque secteur d'activité et ne peut pas être appliquée de manière uniforme.
+
+**En conclusion**, l'entreprise doit touver un équilibre entre le bien-être des employés et les exigences professionnelles.
